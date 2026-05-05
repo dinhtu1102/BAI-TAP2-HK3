@@ -40,31 +40,43 @@ git clone https://github.com/odoo/odoo --depth 1 --branch 17.0
 
 <img width="1017" height="901" alt="image" src="https://github.com/user-attachments/assets/aee4d51e-7bf9-4353-a3ec-24e43b3f4069" />
 
-<img width="1901" height="1024" alt="image" src="https://github.com/user-attachments/assets/9efb803c-82f8-4236-a0f5-23c450107f0b" />
+<img width="1011" height="486" alt="image" src="https://github.com/user-attachments/assets/34b58305-a625-4039-baa3-d82d0d91a666" />
 
-<img width="1855" height="933" alt="image" src="https://github.com/user-attachments/assets/48c153a1-5ab5-4c54-a646-a049a2b88ad1" />
+<img width="1001" height="540" alt="image" src="https://github.com/user-attachments/assets/5b0ecc55-4640-4e5d-8293-481b93b783d1" />
 
-<img width="1908" height="1079" alt="image" src="https://github.com/user-attachments/assets/bc5efed4-9f33-4193-b9bb-abf8da5689bc" />
+<img width="1919" height="1030" alt="image" src="https://github.com/user-attachments/assets/cc692954-9935-4d7f-a718-da82271949ae" />
 
-<img width="1869" height="1015" alt="image" src="https://github.com/user-attachments/assets/10a563a4-81c4-4eb9-a860-beaf6c219671" />
+<img width="1919" height="1051" alt="image" src="https://github.com/user-attachments/assets/b468c9ca-e427-4f69-8c1d-2634163a862c" />
 
 * cấu hình domain tên miền cho trang wed
 
-<img width="1870" height="973" alt="image" src="https://github.com/user-attachments/assets/7a6d4420-41d2-4130-b4b4-a50728cdaa08" />
+<img width="1909" height="1016" alt="image" src="https://github.com/user-attachments/assets/aac38040-564a-4c5a-9805-46fe42952507" />
 
 * Kết quả tìm kiếm
 
-<img width="1901" height="1024" alt="image" src="https://github.com/user-attachments/assets/96cedf9a-8001-4570-82a8-6a0c5225737e" />
+<img width="1919" height="1079" alt="image" src="https://github.com/user-attachments/assets/be070c0a-eeda-46af-a71f-19f29cded21f" />
+
+<img width="1919" height="1043" alt="image" src="https://github.com/user-attachments/assets/b94fd8b3-d44c-43a2-948f-d2141930337d" />
 
 * cài đặt ngôn ngữ cho Odoo
-
-<img width="1889" height="1021" alt="image" src="https://github.com/user-attachments/assets/288de006-259f-4cf4-8ee5-be2b7a048284" />
+* 
+<img width="1919" height="1038" alt="image" src="https://github.com/user-attachments/assets/09b92700-26bc-45e3-b2af-5442098cc8d3" />
 
 * cài đặt miền cho Odoo
 
 <img width="1871" height="1010" alt="image" src="https://github.com/user-attachments/assets/c88f15ec-31dd-4716-ad1e-a118ae3d9015" />
 
+* Kết quả đạt được như sau
 
+- Đăng nhập tài khoản 
+
+<img width="1919" height="1079" alt="image" src="https://github.com/user-attachments/assets/a08b89ab-76b9-4039-8d97-43b35f923717" />
+
+- trang chỉnh sửa giao diện trang wed
+
+<img width="1919" height="1079" alt="image" src="https://github.com/user-attachments/assets/0502d596-7cb3-48b4-a8cb-73781f5f28f2" />
+
+<img width="1919" height="1053" alt="image" src="https://github.com/user-attachments/assets/f73dee4f-b006-4460-9c28-99e1ae344b30" />
 
 
 
